@@ -1,0 +1,15 @@
+[package]
+name = "pinocchio-jupiter-cpi"
+version = "0.1.0"
+edition = "2021"
+description = "Jupiter swap wrapper using Pinocchio"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+bytemuck = { version = "1.23.0", features = ["derive", "min_const_generics"] }
+pinocchio = "0.8.4"
+pinocchio-pubkey = "0.2.4"
+pinocchio-system = "0.2.3"
+pinocchio-token = "0.3.0"
